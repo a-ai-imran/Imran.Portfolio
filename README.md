@@ -18,3 +18,7 @@ Open `index.html` in a browser to preview locally, or serve the repository with 
 
 - [GitHub](https://github.com/a-ai-imran)
 - [LinkedIn](https://www.linkedin.com/in/imran8380/)
+
+## Design inspiration
+
+This portfolio's revised visual direction is independently implemented and inspired by [Ibrahim Memon's Free Figma Portfolio Template](https://www.figma.com/community/file/1182197835889504018/free-figma-portfolio-template). The website uses original markup, styles, and illustrative graphics; it does not copy the template's code, signature, image assets, or personal content. The ClientHub images are compiled interface previews with fictional sample data. The portrait is the portfolio owner's approved image.
