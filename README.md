@@ -17,7 +17,7 @@ Open `index.html` in a browser to preview locally, or serve the repository with 
 ## Connect
 
 - [GitHub](https://github.com/a-ai-imran)
-- [LinkedIn](https://www.linkedin.com/in/imran8380/)
+- [LinkedIn](https://www.linkedin.com/in/a-ai-imran/)
 
 ## Design inspiration
 
